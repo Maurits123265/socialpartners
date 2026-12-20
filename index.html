@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Partners - AI video studio</title>
+<meta name="claude:search" content="Portfolio site of a small studio that makes short AI product videos, drawn animations, photo slideshows and lifestyle product photos for brands and webshops. It shows playable vertical sample videos, slideshow carousels, a photo grid, four service packages with prices and a short how-it-works. Looks like a dark green creative-agency landing page.">
+<meta name="description" content="AI product videos, drawn animations and photo slideshows for brands. First sample free.">
+<meta property="og:title" content="Social Partners - short videos that sell">
+<meta property="og:description" content="AI product videos, drawn animations and photo slideshows for brands. First sample free.">
+<meta property="og:image" content="https://maurits123265.github.io/socialpartners/og.jpg">
+<meta property="og:url" content="https://maurits123265.github.io/socialpartners/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2300463c'/%3E%3Ctext x='16' y='21' font-size='14' font-family='Arial' font-weight='700' fill='%23e6f5c8' text-anchor='middle'%3ESP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--bg:light-dark(#ffffff,#0d1714);--ink:light-dark(#10201c,#eef5f1);--soft:light-dark(#4b5d57,#a8bcb4);--panel:light-dark(#f1f6f3,#15241f);--rule:light-dark(#dbe6e0,#243630)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.06;margin:0}
+h1{font-size:clamp(36px,5.4vw,58px);letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:14px}
+h3{font-size:20px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:var(--g);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:22px;min-height:60px;flex-wrap:wrap}
+.logo{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--lime);color:var(--g);font-size:14px;margin-right:10px;vertical-align:middle}
+nav b{font-family:"Inter Tight";font-size:19px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
+nav .btn{opacity:1}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;background:var(--coral);color:#10201c;font-weight:600;text-decoration:none;border-radius:999px;border:0;font-size:16px;cursor:pointer}
+.btn.alt{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+header{background:var(--g);color:#fff;padding:38px 0 56px}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:center}
+header p{color:var(--lime);font-size:19px;max-width:30em;margin-top:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;color:var(--lime);font-size:14.5px}
+.facts b{display:block;color:#fff;font-family:"Inter Tight";font-size:26px}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:end}
+.phone{border-radius:22px;overflow:hidden;background:#000;border:4px solid #0b2a25;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.phone:nth-child(2){transform:translateY(-26px)}
+video,.phone img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+section{padding:64px 0}
+section.tint{background:var(--panel)}
+.lead{color:var(--soft);max-width:44em;font-size:17.5px}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:26px}
+.vids figure{margin:0}
+.vids video{border-radius:16px}
+figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
+figcaption b{display:block;color:var(--ink);font-size:16.5px}
+.tag{display:inline-block;background:var(--lime);color:var(--g);font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin-bottom:6px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-top:22px}
+.rail img{flex:0 0 min(240px,62vw);aspect-ratio:9/16;object-fit:cover;border-radius:14px;scroll-snap-align:start}
+.railnav{display:flex;gap:8px;margin-top:8px}
+.railnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:24px}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block}
+.pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
+.pk div{background:var(--bg);border:1.5px solid var(--rule);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.pk .best{border-color:var(--g);box-shadow:0 0 0 2px var(--g)}
+.price{font-family:"Inter Tight";font-size:40px;font-weight:700;margin:8px 0 2px}
+.price small{font-size:15px;font-weight:500;color:var(--soft)}
+.pk ul{padding-left:18px;margin:12px 0 0;color:var(--soft)}
+.pk li{margin-bottom:6px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:24px}
+.steps b{font-family:"Inter Tight";font-size:44px;color:var(--coral);display:block;line-height:1}
+.steps h3{margin:10px 0 6px}
+.steps p{color:var(--soft)}
+.anim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:24px}
+.anim video{border-radius:16px}
+footer{background:var(--g);color:#fff;padding:60px 0}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+footer p{color:var(--lime)}
+.contact{background:rgba(255,255,255,.07);border-radius:18px;padding:24px}
+.contact code{display:block;font:600 18px/1.4 Inter;margin:6px 0 14px;overflow-wrap:anywhere}
+details{border-bottom:1px solid var(--rule);padding:16px 0}summary{font-weight:600;cursor:pointer;font-size:17px;min-height:30px}details p{color:var(--soft);margin:10px 0 0}
+.small{font-size:13.5px;color:var(--soft)}
+footer .small{color:#b9d6c9}
+@media(max-width:900px){header .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}.pk{grid-template-columns:repeat(2,minmax(0,1fr))}.photos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.vids,.anim,.steps,.pk{grid-template-columns:minmax(0,1fr)}nav a:not(.btn){display:none}.phone:nth-child(2){transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+button:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b><span class="logo">SP</span>Social Partners</b><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#how">How it works</a><a class="btn" href="#contact">Get a free sample</a></div></nav>
+
+<header><div class="wrap">
+ <div>
+  <h1>Short videos that make people stop scrolling and buy</h1>
+  <p>We make AI product videos, drawn animations and photo slideshows for your brand. No film crew, no studio, no waiting weeks. Ready to post on TikTok, Instagram Reels and YouTube Shorts.</p>
+  <div class="cta"><a class="btn" href="#contact">Get a free sample</a><a class="btn alt" href="#work">See our work</a></div>
+  <div class="facts"><div><b>3 days</b>delivery</div><div><b>Dutch + English</b>voice-overs</div><div><b>From €29</b>per order</div></div>
+ </div>
+ <div class="phones" id="phones"></div>
+</div></header>
+
+<section id="work"><div class="wrap">
+ <h2>Videos we make</h2>
+ <p class="lead">Every video is built around your real product: its exact shape, colour and packaging. You choose the style, we handle script, voice, captions and editing.</p>
+ <div class="vids" id="vids"></div>
+</div></section>
+
+<section class="tint"><div class="wrap">
+ <h2>Drawn animations</h2>
+ <p class="lead">No face needed. We draw a short story around your product, with a voice and captions. On our own TikTok account a drawn animation got 2.6 times the views of our regular videos.</p>
+ <div class="anim" id="anim"></div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Photo slideshows</h2>
+ <p class="lead">Swipeable photo posts for TikTok and Instagram. They are cheap to make, quick to test and they keep people swiping to the last slide, where your offer is.</p>
+ <div class="rail" id="rail"></div>
+ <div class="railnav"><button id="prev" aria-label="Previous slides">&#8249;</button><button id="next" aria-label="Next slides">&#8250;</button></div>
+</div></section>
+
+<section class="tint"><div class="wrap">
+ <h2>Lifestyle product photos</h2>
+ <p class="lead">Your product in a real-looking setting, without a photoshoot. For your webshop, ads or social posts.</p>
+ <div class="photos" id="photos"></div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+ <h2>Simple pricing</h2>
+ <p class="lead">Fixed prices, no hidden costs. Every order includes one round of changes.</p>
+ <div class="pk" id="pk"></div>
+ <p class="small" style="margin-top:14px">Prices excl. VAT. AI-made content is labelled as AI where a platform asks for it.</p>
+</div></section>
+
+<section class="tint" id="how"><div class="wrap">
+ <h2>How it works</h2>
+ <div class="steps" id="steps"></div>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:860px">
+ <h2>Questions</h2>
+ <details><summary>Is the content made with AI?</summary><p>Yes. We use AI for presenters, voices, animations and settings, and we say so openly. Your product itself is always shown exactly as it is.</p></details>
+ <details><summary>Can I use the videos in paid ads?</summary><p>Yes. You can use everything on your own channels and in your ads.</p></details>
+ <details><summary>Which languages?</summary><p>Dutch and English voice-overs and captions. Other languages on request.</p></details>
+ <details><summary>What do you need from me?</summary><p>A link to your product and, if you have them, a few photos. That is enough to start.</p></details>
+ <details><summary>What if I do not like it?</summary><p>Every order includes one round of changes. The first sample is free, so you only pay once you have seen our quality.</p></details>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+ <div>
+  <h2>Try us for free</h2>
+  <p>Send us a link to your product. Within 2 working days you get one free sample slideshow or 3 product photos, so you can see the quality before you pay anything.</p>
+  <p class="small">All examples on this page are our own test work, not client orders.</p>
+ </div>
+ <div class="contact">
+  <span>Email us</span>
+  <code id="mail">socialstudiopartners@outlook.com</code>
+  <a class="btn" id="copy" href="#contact">Copy email address</a>
+ </div>
+</div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+const vid=(s,p)=>`<video src="${s}" ${p?`poster="${p}"`:''} controls playsinline preload="metadata"></video>`;
+$('phones').innerHTML=[['daan_ademstrips_nl.mp4','daan_ademstrips_nl_poster.jpg'],['puppy.mp4','puppy_poster.jpg'],['animatie_6stijlen.mp4','animatie_6stijlen_poster.jpg']].map(v=>`<div class="phone"><video src="${v[0]}" poster="${v[1]}" muted loop playsinline autoplay></video></div>`).join('');
+const vids=[['AI presenter','A presenter who talks about your product','An AI host shows and explains your product, with a Dutch or English voice-over and captions.','daan_ademstrips_nl.mp4','daan_ademstrips_nl_poster.jpg'],['Brand mascot','A character people remember','A cute mascot, like our golden retriever puppy, that presents your products again and again.','puppy.mp4','puppy_poster.jpg'],['AI product video','Your product, in motion','Cinematic shots of your product in use, cut to the beat for short-form video.','kussen_ai.mp4','kussen_ai_poster.jpg']];
+$('vids').innerHTML=vids.map(v=>`<figure>${vid(v[3],v[4])}<figcaption><span class="tag">${v[0]}</span><b>${v[1]}</b>${v[2]}</figcaption></figure>`).join('');
+const anim=[['Talking product','The packaging gets eyes and talks to the viewer.','anim_thee.mp4'],['Comic strip','A familiar moment in four panels, with your product as the fix.','anim_strip.mp4'],['Six styles','One message in six drawing styles, so you pick the one that fits your brand.','animatie_6stijlen.mp4']];
+$('anim').innerHTML=anim.map(a=>`<figure style="margin:0">${vid(a[2])}<figcaption><b>${a[0]}</b>${a[1]}</figcaption></figure>`).join('');
+$('rail').innerHTML=['powerbank_1','powerbank_2','powerbank_3','nekkussen_1','nekkussen_2','nekkussen_3'].map(n=>`<img src="slide_${n}.jpg" alt="Slideshow slide" loading="lazy">`).join('');
+const r=$('rail'),step=()=>r.querySelector('img').clientWidth+12;
+$('prev').onclick=()=>r.scrollBy({left:-step(),behavior:'smooth'});$('next').onclick=()=>r.scrollBy({left:step(),behavior:'smooth'});
+r.tabIndex=0;r.addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()});
+$('photos').innerHTML=[['tas_gracht','Bag by the canal'],['hoesje_bont','Phone case on fur'],['r36s_bed','Game console in bed'],['tas_marmer','Bag on marble'],['koffieblad','Christmas living room'],['acryl_nachtkast','Gift plaque on a nightstand'],['top_paskamer','Top in a fitting room'],['tas_cafe','Bag in a cafe']].map(f=>`<img src="${f[0]}.jpg" alt="${f[1]}" loading="lazy">`).join('');
+const pk=[['Photos','€29',' once',['8 lifestyle photos of 1 product','3 different settings','9:16 and 1:1 formats'],0],['Slideshows','€49',' once',['3 photo slideshows, 5 slides each','Short text on every slide','Caption and hashtags included'],0],['Video','€69',' once',['1 video of 20-30 seconds','AI presenter, mascot or animation','Voice-over and captions'],1],['Monthly','€249',' / month',['6 videos + 6 slideshows','New ideas and hooks every week','Priority delivery'],0]];
+$('pk').innerHTML=pk.map(p=>`<div class="${p[4]?'best':''}">${p[4]?'<span class="tag">Most chosen</span>':''}<h3>${p[0]}</h3><div class="price">${p[1]}<small>${p[2]}</small></div><ul>${p[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('steps').innerHTML=[['Send your product','A link to your product or a few simple photos is enough.'],['We create','Script, visuals, voice and captions. Your product stays exactly as it is.'],['You post','You get everything in one folder, ready to post. One round of changes included.']].map((s,i)=>`<div><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+$('copy').addEventListener('click',async e=>{e.preventDefault();try{await navigator.clipboard.writeText($('mail').textContent);$('copy').textContent='Copied'}catch(_){$('copy').textContent='Select the address above'}});
+}</script>
+</body>
+</html>
